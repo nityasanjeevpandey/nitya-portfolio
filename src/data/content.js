@@ -1,6 +1,10 @@
 // Centralized portfolio content for Nitya Pandey.
 // Updated from resume (NityaResume.pdf). Edit anything here.
 
+// Public-folder assets need the Vite base path so they work both locally and
+// on GitHub Pages under /nitya-portfolio/.
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
 export const site = {
   name: "Nitya Pandey",
   firstName: "Nitya",
@@ -13,13 +17,13 @@ export const site = {
   phone: "+91 6388069862",
   phoneHref: "tel:+916388069862",
   location: "Panvel, Navi Mumbai, Maharashtra, India",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: asset("resume.pdf"),
   socials: {
     github: "https://github.com/nityasanjeevpandey", // TODO: confirm your GitHub URL
     linkedin: "https://www.linkedin.com/in/nityasanjeevpandey", // TODO: confirm your LinkedIn URL
     email: "mailto:nityasanjeevpandey@gmail.com",
   },
-  avatar: "/profile.jpg",
+  avatar: asset("profile.jpg"),
 };
 
 export const navLinks = [
@@ -102,7 +106,7 @@ export const projects = [
     description:
       "A full-stack handmade marketplace built with the MERN stack. It supports role-based authentication for artists and buyers, product management with image uploads, category browsing, and cart/wishlist features — wrapped in a modern, responsive UI.",
     tags: ["MongoDB", "Express.js", "React.js", "Node.js"],
-    image: "/projects/craftelle.svg",
+    image: asset("projects/craftelle.svg"),
     accent: "#F2B8D4",
     accentSoft: "#FCEEF5",
     github: "",
@@ -114,7 +118,7 @@ export const projects = [
     description:
       "A full-stack e-commerce web application with product listing, a contact form, and secure login. Built with a modular React frontend and RESTful Node/Express backend, using bcrypt for password security and MongoDB for data storage.",
     tags: ["React", "Node.js", "Express", "MongoDB"],
-    image: "/projects/shopease.svg",
+    image: asset("projects/shopease.svg"),
     accent: "#B9A5F5",
     accentSoft: "#EFEAFF",
     github: "",
@@ -126,7 +130,7 @@ export const projects = [
     description:
       "A full-stack Java desktop application for vet clinic and pet record management. Features secure login with role-based access, CRUD operations for pets, vets, appointments, payments, and messages, backed by an Apache Derby relational database.",
     tags: ["Java Swing", "JDBC", "Apache Derby", "SQL"],
-    image: "/projects/patthepet.svg",
+    image: asset("projects/patthepet.svg"),
     accent: "#A8D4F5",
     accentSoft: "#EDF6FD",
     github: "",
@@ -138,7 +142,7 @@ export const projects = [
     description:
       "A full-stack ASP.NET Web Forms platform for veterinary appointments and records. Implements CRUD operations using GridView and SQL Server, with Master Pages, Calendar control, and server-side validation for a smooth workflow.",
     tags: ["ASP.NET", "C#", "SQL Server", "Web Forms"],
-    image: "/projects/pawcare.svg",
+    image: asset("projects/pawcare.svg"),
     accent: "#B8DEC9",
     accentSoft: "#EEF8F2",
     github: "",
@@ -150,7 +154,7 @@ export const projects = [
     description:
       "A voice-controlled AI assistant built with Python. It handles voice commands, Wikipedia search, email sending, and everyday automation using libraries like pyttsx3, SpeechRecognition, and smtplib.",
     tags: ["Python", "SpeechRecognition", "Automation"],
-    image: "/projects/ai-assistant.svg",
+    image: asset("projects/ai-assistant.svg"),
     accent: "#F5D0B5",
     accentSoft: "#FFF5EE",
     github: "",
