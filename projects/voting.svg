@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Online Voting System project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8F1"/>
+      <stop offset="100%" stop-color="#FBEFDF"/>
+    </linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#D8A87A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1050" cy="160" r="180" fill="#F9E6D2" fill-opacity="0.8"/>
+  <circle cx="160" cy="650" r="170" fill="#FBEAD8" fill-opacity="0.8"/>
+  <circle cx="220" cy="180" r="90" fill="#FFF1E4" fill-opacity="0.9"/>
+
+  <!-- main browser window -->
+  <g filter="url(#sh)">
+    <rect x="200" y="120" rx="28" width="800" height="500" fill="#FFFFFF" stroke="#F3E4D5"/>
+  </g>
+  <path d="M200 148 Q200 120 228 120 L972 120 Q1000 120 1000 148 L1000 178 L200 178 Z" fill="#FFF9F4"/>
+  <circle cx="235" cy="149" r="7" fill="#F2C4CE"/>
+  <circle cx="257" cy="149" r="7" fill="#F5DEB8"/>
+  <circle cx="279" cy="149" r="7" fill="#C9E3C9"/>
+  <rect x="430" y="137" width="340" height="26" rx="13" fill="#F7F0E9"/>
+  <text x="600" y="155" font-family="Arial,sans-serif" font-size="11" fill="#C4A88F" text-anchor="middle">🔒 secure-vote.gov</text>
+
+  <!-- header inside -->
+  <text x="600" y="245" font-family="Georgia,serif" font-size="34" fill="#6A5445" text-anchor="middle">Online Voting System</text>
+  <text x="600" y="275" font-family="Arial,sans-serif" font-size="13" fill="#B09A89" text-anchor="middle">Cast your vote securely. Your voice matters.</text>
+
+  <!-- ballot box illustration left -->
+  <g transform="translate(340 420)">
+    <!-- box -->
+    <rect x="-90" y="-20" width="180" height="130" rx="12" fill="#F2DCCB"/>
+    <rect x="-90" y="-20" width="180" height="30" rx="12" fill="#EBCFB8"/>
+    <rect x="-90" y="-5" width="180" height="15" fill="#EBCFB8"/>
+    <!-- slot -->
+    <rect x="-35" y="-12" width="70" height="10" rx="5" fill="#C9A98E"/>
+    <!-- ballot paper going in -->
+    <rect x="-25" y="-80" width="50" height="70" rx="4" fill="#FFFFFF" stroke="#ECDDD0"/>
+    <text x="0" y="-50" font-family="Arial,sans-serif" font-size="9" fill="#C9A98E" text-anchor="middle">BALLOT</text>
+    <circle cx="0" cy="-32" r="8" fill="none" stroke="#D8BCA6" stroke-width="1.5"/>
+    <path d="M-4 -32 L-1 -29 L5 -36" fill="none" stroke="#CFA07A" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- label -->
+    <rect x="-55" y="40" width="110" height="34" rx="8" fill="#F9EFE6"/>
+    <text x="0" y="62" font-family="Arial,sans-serif" font-size="12" fill="#A98874" text-anchor="middle" font-weight="600">BALLOT BOX</text>
+  </g>
+
+  <!-- voting options right -->
+  <g transform="translate(620 320)">
+    <text x="0" y="0" font-family="Arial,sans-serif" font-size="13" fill="#A08878" font-weight="700" letter-spacing="1">SELECT A CANDIDATE</text>
+    <!-- option 1 -->
+    <rect x="0" y="20" width="300" height="62" rx="14" fill="#FFF9F5" stroke="#F0E2D6"/>
+    <circle cx="32" cy="51" r="18" fill="#F3E4F5"/>
+    <text x="32" y="56" font-family="Georgia,serif" font-size="14" fill="#A07AAF" text-anchor="middle">A</text>
+    <text x="62" y="46" font-family="Arial,sans-serif" font-size="14" fill="#5E4E44" font-weight="600">Candidate Alpha</text>
+    <text x="62" y="64" font-family="Arial,sans-serif" font-size="11" fill="#B5A69A">Progress Party</text>
+    <circle cx="272" cy="51" r="11" fill="none" stroke="#DCCFC2" stroke-width="1.5"/>
+    <!-- option 2 selected -->
+    <rect x="0" y="94" width="300" height="62" rx="14" fill="#FDF4EC" stroke="#EBCFAF" stroke-width="1.5"/>
+    <circle cx="32" cy="125" r="18" fill="#FBE8D8"/>
+    <text x="32" y="130" font-family="Georgia,serif" font-size="14" fill="#D08A5A" text-anchor="middle">B</text>
+    <text x="62" y="120" font-family="Arial,sans-serif" font-size="14" fill="#5E4E44" font-weight="600">Candidate Beta</text>
+    <text x="62" y="138" font-family="Arial,sans-serif" font-size="11" fill="#B5A69A">Unity Alliance</text>
+    <circle cx="272" cy="125" r="11" fill="#E8B88A" stroke="#E8B88A" stroke-width="1.5"/>
+    <circle cx="272" cy="125" r="4" fill="#FFFFFF"/>
+    <!-- option 3 -->
+    <rect x="0" y="168" width="300" height="62" rx="14" fill="#FFF9F5" stroke="#F0E2D6"/>
+    <circle cx="32" cy="199" r="18" fill="#E6F0E8"/>
+    <text x="32" y="204" font-family="Georgia,serif" font-size="14" fill="#7FA88A" text-anchor="middle">C</text>
+    <text x="62" y="194" font-family="Arial,sans-serif" font-size="14" fill="#5E4E44" font-weight="600">Candidate Gamma</text>
+    <text x="62" y="212" font-family="Arial,sans-serif" font-size="11" fill="#B5A69A">People's Forum</text>
+    <circle cx="272" cy="199" r="11" fill="none" stroke="#DCCFC2" stroke-width="1.5"/>
+    <!-- submit button -->
+    <rect x="70" y="250" width="160" height="44" rx="22" fill="#E8B88A"/>
+    <text x="150" y="277" font-family="Arial,sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="600">Submit Vote</text>
+  </g>
+
+  <!-- floating security badge -->
+  <g filter="url(#sh)">
+    <rect x="100" y="320" width="170" height="80" rx="18" fill="#FFFFFF" stroke="#F3E4D5"/>
+  </g>
+  <circle cx="135" cy="360" r="20" fill="#F5F0E6"/>
+  <path d="M135 346 L148 352 L148 362 C148 372 135 378 135 378 C135 378 122 372 122 362 L122 352 Z" fill="#E8D7B8" stroke="#D9C49A" stroke-width="1"/>
+  <path d="M130 361 L134 365 L141 356" fill="none" stroke="#A68A52" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="162" y="356" font-family="Arial,sans-serif" font-size="12" fill="#6A5445" font-weight="600">Secure</text>
+  <text x="162" y="374" font-family="Arial,sans-serif" font-size="10" fill="#B09A89">Encrypted vote</text>
+
+  <!-- floating results badge -->
+  <g filter="url(#sh)">
+    <rect x="920" y="450" width="180" height="100" rx="18" fill="#FFFFFF" stroke="#F3E4D5"/>
+  </g>
+  <text x="948" y="482" font-family="Arial,sans-serif" font-size="12" fill="#6A5445" font-weight="600">Live Results</text>
+  <rect x="948" y="495" width="124" height="7" rx="3.5" fill="#F5EDE4"/>
+  <rect x="948" y="495" width="86" height="7" rx="3.5" fill="#F0CFAE"/>
+  <rect x="948" y="510" width="124" height="7" rx="3.5" fill="#F5EDE4"/>
+  <rect x="948" y="510" width="60" height="7" rx="3.5" fill="#EBDAC7"/>
+  <rect x="948" y="525" width="124" height="7" rx="3.5" fill="#F5EDE4"/>
+  <rect x="948" y="525" width="40" height="7" rx="3.5" fill="#E6DCD2"/>
+</svg>

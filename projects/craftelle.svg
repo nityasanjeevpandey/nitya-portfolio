@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Craftelle project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3F8"/>
+      <stop offset="100%" stop-color="#F9E6EF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFF8FB" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#D49AB8" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="180" cy="140" r="170" fill="#F6DCEA" fill-opacity="0.8"/>
+  <circle cx="1020" cy="620" r="190" fill="#F2D4E5" fill-opacity="0.6"/>
+  <circle cx="980" cy="160" r="90" fill="#FBEAF2" fill-opacity="0.9"/>
+  <!-- storefront window -->
+  <g filter="url(#sh)">
+    <rect x="170" y="120" rx="28" width="860" height="520" fill="url(#card)" stroke="#F4DEEA"/>
+  </g>
+  <path d="M170 148 Q170 120 198 120 L1002 120 Q1030 120 1030 148 L1030 178 L170 178 Z" fill="#FDF6F9"/>
+  <circle cx="205" cy="149" r="7" fill="#F2C4CE"/>
+  <circle cx="227" cy="149" r="7" fill="#F5DEB8"/>
+  <circle cx="249" cy="149" r="7" fill="#C9E3C9"/>
+  <text x="600" y="155" font-family="Georgia,serif" font-size="22" fill="#C07A9E" text-anchor="middle" font-style="italic">Craftelle</text>
+  <text x="860" y="154" font-family="Arial,sans-serif" font-size="12" fill="#C9AABC">handmade marketplace</text>
+  <!-- hero banner inside -->
+  <rect x="210" y="205" width="780" height="130" rx="20" fill="#FBEEF4"/>
+  <text x="260" y="258" font-family="Georgia,serif" font-size="38" fill="#8E5674">Discover handmade</text>
+  <text x="260" y="292" font-family="Georgia,serif" font-size="38" fill="#C98AAA" font-style="italic">with heart.</text>
+  <text x="260" y="320" font-family="Arial,sans-serif" font-size="13" fill="#B89AAA">Unique creations from independent artists</text>
+  <!-- decorative flower in banner -->
+  <g transform="translate(860 270)">
+    <circle cx="0" cy="0" r="34" fill="#F2D3E2"/>
+    <circle cx="0" cy="-28" r="18" fill="#F5DCE8"/>
+    <circle cx="24" cy="-14" r="18" fill="#F5DCE8"/>
+    <circle cx="24" cy="14" r="18" fill="#F5DCE8"/>
+    <circle cx="0" cy="28" r="18" fill="#F5DCE8"/>
+    <circle cx="-24" cy="14" r="18" fill="#F5DCE8"/>
+    <circle cx="-24" cy="-14" r="18" fill="#F5DCE8"/>
+    <circle cx="0" cy="0" r="12" fill="#FBECC8"/>
+  </g>
+  <g transform="translate(940 235) scale(0.6)">
+    <circle cx="0" cy="0" r="34" fill="#ECDCEF"/>
+    <circle cx="0" cy="-28" r="18" fill="#F1E6F5"/>
+    <circle cx="24" cy="-14" r="18" fill="#F1E6F5"/>
+    <circle cx="24" cy="14" r="18" fill="#F1E6F5"/>
+    <circle cx="0" cy="28" r="18" fill="#F1E6F5"/>
+    <circle cx="-24" cy="14" r="18" fill="#F1E6F5"/>
+    <circle cx="-24" cy="-14" r="18" fill="#F1E6F5"/>
+    <circle cx="0" cy="0" r="12" fill="#FBECC8"/>
+  </g>
+  <!-- product cards -->
+  <!-- card 1 -->
+  <g filter="url(#sh)">
+    <rect x="230" y="365" width="210" height="245" rx="20" fill="#FFFFFF" stroke="#F5E6EE"/>
+  </g>
+  <rect x="244" y="379" width="182" height="140" rx="14" fill="#FBEFF5"/>
+  <!-- vase illustration -->
+  <g transform="translate(335 455)">
+    <ellipse cx="0" cy="-45" rx="38" ry="10" fill="#F2D8E6"/>
+    <path d="M-28 -45 C-30 -10 -22 30 0 45 C22 30 30 -10 28 -45 Z" fill="#F0C9DC"/>
+    <ellipse cx="0" cy="-45" rx="28" ry="7" fill="#FBE6EF"/>
+    <path d="M-10 -45 L-18 -90 M0 -45 L0 -100 M10 -45 L18 -88" stroke="#9DC0A0" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-18" cy="-95" r="10" fill="#F5CFE0"/>
+    <circle cx="0" cy="-108" r="11" fill="#F2C2D8"/>
+    <circle cx="18" cy="-93" r="9" fill="#F5D4E3"/>
+    <circle cx="-18" cy="-95" r="4" fill="#FBECC8"/>
+    <circle cx="0" cy="-108" r="4" fill="#FBECC8"/>
+    <circle cx="18" cy="-93" r="4" fill="#FBECC8"/>
+  </g>
+  <text x="260" y="548" font-family="Georgia,serif" font-size="16" fill="#6E5565">Ceramic Vase</text>
+  <text x="260" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Studio Bloom</text>
+  <rect x="260" y="582" width="64" height="22" rx="11" fill="#FBEEF4"/>
+  <text x="292" y="597" font-family="Arial,sans-serif" font-size="10" fill="#C07A9E" text-anchor="middle">₹ 850</text>
+  <circle cx="410" cy="592" r="14" fill="#FBEFF5" stroke="#F0D8E6"/>
+  <path d="M404 592 C404 588 408 586 410 589 C412 586 416 588 416 592 C416 597 410 601 410 601 C410 601 404 597 404 592 Z" fill="#E8AFC8"/>
+
+  <!-- card 2 -->
+  <g filter="url(#sh)">
+    <rect x="470" y="365" width="210" height="245" rx="20" fill="#FFFFFF" stroke="#F5E6EE"/>
+  </g>
+  <rect x="484" y="379" width="182" height="140" rx="14" fill="#F7F2FB"/>
+  <!-- candle illustration -->
+  <g transform="translate(575 465)">
+    <ellipse cx="0" cy="35" rx="46" ry="10" fill="#E8DCEF"/>
+    <rect x="-30" y="-20" width="60" height="55" rx="8" fill="#EEDFF5"/>
+    <rect x="-30" y="-20" width="60" height="14" rx="8" fill="#E5D2EF"/>
+    <path d="M0 -55 C10 -40 8 -28 0 -20 C-8 -28 -10 -40 0 -55 Z" fill="#FBE3A8"/>
+    <path d="M0 -48 C6 -38 5 -30 0 -24 C-5 -30 -6 -38 0 -48 Z" fill="#FFF4C9"/>
+    <line x1="0" y1="-20" x2="0" y2="-28" stroke="#8A7A6A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-50 10 Q-40 -5 -25 5" fill="none" stroke="#DCCBE8" stroke-width="1.5"/>
+    <path d="M25 0 Q40 -10 50 5" fill="none" stroke="#DCCBE8" stroke-width="1.5"/>
+  </g>
+  <text x="500" y="548" font-family="Georgia,serif" font-size="16" fill="#6E5565">Soy Candle</text>
+  <text x="500" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Glow & Co.</text>
+  <rect x="500" y="582" width="64" height="22" rx="11" fill="#FBEEF4"/>
+  <text x="532" y="597" font-family="Arial,sans-serif" font-size="10" fill="#C07A9E" text-anchor="middle">₹ 450</text>
+  <circle cx="650" cy="592" r="14" fill="#FBEEF5" stroke="#F0D8E6"/>
+  <path d="M644 592 C644 588 648 586 650 589 C652 586 656 588 656 592 C656 597 650 601 650 601 C650 601 644 597 644 592 Z" fill="#E8AFC8"/>
+
+  <!-- card 3 -->
+  <g filter="url(#sh)">
+    <rect x="710" y="365" width="210" height="245" rx="20" fill="#FFFFFF" stroke="#F5E6EE"/>
+  </g>
+  <rect x="724" y="379" width="182" height="140" rx="14" fill="#F3F7FB"/>
+  <!-- tote bag illustration -->
+  <g transform="translate(815 460)">
+    <path d="M-22 -30 C-22 -60 22 -60 22 -30" fill="none" stroke="#D4C4B5" stroke-width="4"/>
+    <path d="M-45 -30 L-38 50 L38 50 L45 -30 Z" fill="#EEDFD2"/>
+    <path d="M-45 -30 L45 -30 L43 -15 L-43 -15 Z" fill="#E5D3C3"/>
+    <g transform="translate(0 10)" fill="#D8AFC2">
+      <circle cx="0" cy="0" r="8"/>
+      <circle cx="0" cy="-16" r="6"/>
+      <circle cx="14" cy="-8" r="6"/>
+      <circle cx="14" cy="8" r="6"/>
+      <circle cx="0" cy="16" r="6"/>
+      <circle cx="-14" cy="8" r="6"/>
+      <circle cx="-14" cy="-8" r="6"/>
+      <circle cx="0" cy="0" r="4" fill="#FBECC8"/>
+    </g>
+  </g>
+  <text x="740" y="548" font-family="Georgia,serif" font-size="16" fill="#6E5565">Handmade Tote</text>
+  <text x="740" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Thread & Tales</text>
+  <rect x="740" y="582" width="64" height="22" rx="11" fill="#FBEEF4"/>
+  <text x="772" y="597" font-family="Arial,sans-serif" font-size="10" fill="#C07A9E" text-anchor="middle">₹ 650</text>
+  <circle cx="890" cy="592" r="14" fill="#FBEEF5" stroke="#F0D8E6"/>
+  <path d="M884 592 C884 588 888 586 890 589 C892 586 896 588 896 592 C896 597 890 601 890 601 C890 601 884 597 884 592 Z" fill="#E8AFC8"/>
+</svg>
