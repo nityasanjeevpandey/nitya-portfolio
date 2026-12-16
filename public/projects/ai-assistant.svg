@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="AI Assistant project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF8F1"/><stop offset="100%" stop-color="#FBEFDF"/></linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#D8A87A" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="200" cy="180" r="170" fill="#F8E6D5" fill-opacity="0.8"/>
+  <circle cx="1020" cy="640" r="200" fill="#F6E3CF" fill-opacity="0.6"/>
+  <!-- phone/device -->
+  <g filter="url(#sh)"><rect x="470" y="100" rx="40" width="280" height="560" fill="#FFFFFF" stroke="#F0E1D3" stroke-width="2"/></g>
+  <rect x="480" y="110" width="260" height="540" rx="34" fill="#FFFDFB"/>
+  <rect x="570" y="125" width="80" height="26" rx="13" fill="#F7F0E9"/>
+  <text x="610" y="185" font-family="Georgia,serif" font-size="26" fill="#6A5445" text-anchor="middle">A.I. Assistant</text>
+  <text x="610" y="210" font-family="Arial,sans-serif" font-size="11" fill="#B7A393" text-anchor="middle" letter-spacing="2">LISTENING...</text>
+  <!-- waveform / mic circle -->
+  <circle cx="610" cy="340" r="95" fill="#FBF2EA" stroke="#F0E1D3"/>
+  <circle cx="610" cy="340" r="72" fill="#F8EDE2"/>
+  <circle cx="610" cy="340" r="48" fill="#F3DFC9"/>
+  <g transform="translate(610 340)">
+    <rect x="-14" y="-28" width="28" height="44" rx="14" fill="#E3B88E"/>
+    <path d="M-28 4 C-28 24 -12 36 0 38 C12 36 28 24 28 4" fill="none" stroke="#D9A97A" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="38" x2="0" y2="54" stroke="#D9A97A" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-16" y1="54" x2="16" y2="54" stroke="#D9A97A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- command bubbles -->
+  <g filter="url(#sh)"><rect x="150" y="260" width="250" height="74" rx="20" fill="#FFFFFF" stroke="#F0E1D3"/></g>
+  <text x="180" y="292" font-family="Arial,sans-serif" font-size="12" fill="#A08978">You said</text>
+  <text x="180" y="318" font-family="Arial,sans-serif" font-size="15" fill="#5E4E44" font-weight="600">"Search Wikipedia for Python"</text>
+
+  <g filter="url(#sh)"><rect x="800" y="240" width="250" height="74" rx="20" fill="#FFFFFF" stroke="#F0E1D3"/></g>
+  <text x="830" y="272" font-family="Arial,sans-serif" font-size="12" fill="#A08978">Assistant</text>
+  <text x="830" y="298" font-family="Arial,sans-serif" font-size="15" fill="#5E4E44" font-weight="600">"Here's what I found..."</text>
+
+  <g filter="url(#sh)"><rect x="140" y="430" width="260" height="74" rx="20" fill="#FFFFFF" stroke="#F0E1D3"/></g>
+  <text x="170" y="462" font-family="Arial,sans-serif" font-size="12" fill="#A08978">You said</text>
+  <text x="170" y="488" font-family="Arial,sans-serif" font-size="15" fill="#5E4E44" font-weight="600">"Send an email to my team"</text>
+
+  <g filter="url(#sh)"><rect x="810" y="430" width="240" height="74" rx="20" fill="#FFFFFF" stroke="#F0E1D3"/></g>
+  <text x="840" y="462" font-family="Arial,sans-serif" font-size="12" fill="#A08978">Assistant</text>
+  <text x="840" y="488" font-family="Arial,sans-serif" font-size="15" fill="#5E4E44" font-weight="600">"Email draft is ready."</text>
+
+  <!-- feature pills -->
+  <rect x="505" y="520" width="90" height="30" rx="15" fill="#FBF1E6"/><text x="550" y="540" font-family="Arial,sans-serif" font-size="10" fill="#B88B64" text-anchor="middle" font-weight="600">Voice</text>
+  <rect x="602" y="520" width="96" height="30" rx="15" fill="#FBF1E6"/><text x="650" y="540" font-family="Arial,sans-serif" font-size="10" fill="#B88B64" text-anchor="middle" font-weight="600">Wikipedia</text>
+  <rect x="550" y="558" width="120" height="30" rx="15" fill="#FBF1E6"/><text x="610" y="578" font-family="Arial,sans-serif" font-size="10" fill="#B88B64" text-anchor="middle" font-weight="600">Automation</text>
+</svg>

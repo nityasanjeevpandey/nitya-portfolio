@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="PatThePet project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EEF7FF"/><stop offset="100%" stop-color="#DDEEFE"/></linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#7AA9D8" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="210" cy="180" r="170" fill="#D7EAFB" fill-opacity="0.8"/>
+  <circle cx="1000" cy="620" r="200" fill="#D2E6FA" fill-opacity="0.6"/>
+  <g filter="url(#sh)"><rect x="190" y="130" rx="28" width="820" height="500" fill="#FFFFFF" fill-opacity="0.92" stroke="#E0ECF8"/></g>
+  <path d="M190 158 Q190 130 218 130 L982 130 Q1010 130 1010 158 L1010 188 L190 188 Z" fill="#F6FAFF"/>
+  <circle cx="225" cy="159" r="7" fill="#F2C4CE"/><circle cx="247" cy="159" r="7" fill="#F5DEB8"/><circle cx="269" cy="159" r="7" fill="#C9E3C9"/>
+  <text x="600" y="165" font-family="Georgia,serif" font-size="22" fill="#5E86AE" text-anchor="middle">PatThePet Clinic</text>
+  <!-- sidebar -->
+  <rect x="220" y="215" width="170" height="385" rx="16" fill="#F1F7FD"/>
+  <rect x="240" y="245" width="130" height="36" rx="10" fill="#E1EFFA"/><text x="305" y="268" font-family="Arial,sans-serif" font-size="12" fill="#5E86AE" text-anchor="middle" font-weight="700">Dashboard</text>
+  <text x="260" y="320" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Pets</text>
+  <text x="260" y="355" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Appointments</text>
+  <text x="260" y="390" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Veterinarians</text>
+  <text x="260" y="425" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Payments</text>
+  <text x="260" y="460" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Messages</text>
+  <!-- main -->
+  <text x="430" y="255" font-family="Georgia,serif" font-size="30" fill="#486F93">Pet Records</text>
+  <text x="430" y="282" font-family="Arial,sans-serif" font-size="13" fill="#95AEC4">Manage pets, appointments & care in one place</text>
+  <!-- pet cards -->
+  <g filter="url(#sh)"><rect x="430" y="310" width="250" height="130" rx="18" fill="#FFFFFF" stroke="#E6EFF8"/></g>
+  <circle cx="480" cy="365" r="34" fill="#FBEFDB"/><path d="M468 360 C468 352 476 348 480 354 C484 348 492 352 492 360 C492 372 480 382 480 382 C480 382 468 372 468 360 Z" fill="#F2C9A8"/>
+  <text x="530" y="352" font-family="Arial,sans-serif" font-size="16" fill="#486F93" font-weight="700">Bruno</text>
+  <text x="530" y="374" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Golden Retriever · 3 yrs</text>
+  <rect x="530" y="390" width="86" height="24" rx="12" fill="#EDF6EE"/><text x="573" y="406" font-family="Arial,sans-serif" font-size="10" fill="#74A989" text-anchor="middle">Healthy</text>
+
+  <g filter="url(#sh)"><rect x="700" y="310" width="260" height="130" rx="18" fill="#FFFFFF" stroke="#E6EFF8"/></g>
+  <circle cx="750" cy="365" r="34" fill="#EDF1FB"/><circle cx="742" cy="360" r="4" fill="#8AA3C8"/><circle cx="758" cy="360" r="4" fill="#8AA3C8"/><path d="M742 376 Q750 382 758 376" fill="none" stroke="#8AA3C8" stroke-width="2" stroke-linecap="round"/>
+  <text x="800" y="352" font-family="Arial,sans-serif" font-size="16" fill="#486F93" font-weight="700">Misty</text>
+  <text x="800" y="374" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Persian Cat · 2 yrs</text>
+  <rect x="800" y="390" width="86" height="24" rx="12" fill="#FFF6E8"/><text x="843" y="406" font-family="Arial,sans-serif" font-size="10" fill="#D4A86A" text-anchor="middle">Checkup</text>
+
+  <!-- appointment table -->
+  <g filter="url(#sh)"><rect x="430" y="465" width="530" height="140" rx="18" fill="#FFFFFF" stroke="#E6EFF8"/></g>
+  <text x="455" y="497" font-family="Arial,sans-serif" font-size="14" fill="#486F93" font-weight="700">Upcoming Appointments</text>
+  <line x1="455" y1="512" x2="935" y2="512" stroke="#EDF2F7"/>
+  <text x="455" y="538" font-family="Arial,sans-serif" font-size="12" fill="#6E8AA3">Bruno</text><text x="560" y="538" font-family="Arial,sans-serif" font-size="12" fill="#9AB0C3">Vaccination</text><text x="730" y="538" font-family="Arial,sans-serif" font-size="12" fill="#9AB0C3">Dr. Mehta</text><text x="860" y="538" font-family="Arial,sans-serif" font-size="12" fill="#7BA7D0">Today</text>
+  <text x="455" y="572" font-family="Arial,sans-serif" font-size="12" fill="#6E8AA3">Misty</text><text x="560" y="572" font-family="Arial,sans-serif" font-size="12" fill="#9AB0C3">General Checkup</text><text x="730" y="572" font-family="Arial,sans-serif" font-size="12" fill="#9AB0C3">Dr. Rao</text><text x="860" y="572" font-family="Arial,sans-serif" font-size="12" fill="#9AB0C3">Tomorrow</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Prolyn project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1ECFF"/>
+      <stop offset="100%" stop-color="#E6DDFA"/>
+    </linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C9B8F5"/>
+      <stop offset="100%" stop-color="#A995E8"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F3EEFF" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#8A76C8" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="180" fill="#DCD0F7" fill-opacity="0.7"/>
+  <circle cx="160" cy="680" r="160" fill="#E8DFFB" fill-opacity="0.8"/>
+  <circle cx="1050" cy="650" r="120" fill="#D6C8F5" fill-opacity="0.5"/>
+  <!-- main dashboard window -->
+  <g filter="url(#sh)">
+    <rect x="180" y="130" rx="28" ry="28" width="720" height="480" fill="url(#p2)" stroke="#E6DBFA" stroke-width="1.5"/>
+  </g>
+  <!-- window top bar -->
+  <path d="M180 158 Q180 130 208 130 L872 130 Q900 130 900 158 L900 185 L180 185 Z" fill="#F7F4FF"/>
+  <circle cx="215" cy="158" r="7" fill="#F2C4CE"/>
+  <circle cx="237" cy="158" r="7" fill="#F5DEB8"/>
+  <circle cx="259" cy="158" r="7" fill="#C9E3C9"/>
+  <text x="540" y="164" font-family="Georgia,serif" font-size="18" fill="#8A7AAF" text-anchor="middle">Prolyn Workspace</text>
+  <!-- sidebar -->
+  <rect x="210" y="210" width="150" height="370" rx="16" fill="#F3EEFF"/>
+  <rect x="228" y="240" width="114" height="34" rx="10" fill="#E7DDFB"/>
+  <circle cx="248" cy="257" r="6" fill="#B9A5F5"/>
+  <rect x="262" y="252" width="60" height="8" rx="4" fill="#B9A5F5" fill-opacity="0.7"/>
+  <rect x="228" y="290" width="114" height="34" rx="10" fill="transparent"/>
+  <circle cx="248" cy="307" r="6" fill="#D3C7F0"/>
+  <rect x="262" y="302" width="52" height="8" rx="4" fill="#D3C7F0"/>
+  <rect x="228" y="340" width="114" height="34" rx="10" fill="transparent"/>
+  <circle cx="248" cy="357" r="6" fill="#D3C7F0"/>
+  <rect x="262" y="352" width="66" height="8" rx="4" fill="#D3C7F0"/>
+  <rect x="228" y="390" width="114" height="34" rx="10" fill="transparent"/>
+  <circle cx="248" cy="407" r="6" fill="#D3C7F0"/>
+  <rect x="262" y="402" width="44" height="8" rx="4" fill="#D3C7F0"/>
+  <!-- kanban columns -->
+  <text x="400" y="245" font-family="Georgia,serif" font-size="22" fill="#5E4B8A" font-weight="700">Team Project Board</text>
+  <text x="400" y="272" font-family="Arial,sans-serif" font-size="13" fill="#9A90B5">Track tasks, collaborate, and deliver together</text>
+  <!-- column 1 -->
+  <rect x="390" y="295" width="150" height="265" rx="14" fill="#F8F6FD"/>
+  <text x="410" y="322" font-family="Arial,sans-serif" font-size="12" fill="#8A7AAF" font-weight="700" letter-spacing="1">TO DO</text>
+  <circle cx="520" cy="318" r="11" fill="#EFE8FB"/>
+  <text x="520" y="322" font-family="Arial,sans-serif" font-size="10" fill="#9A84D8" text-anchor="middle">3</text>
+  <rect x="404" y="338" width="122" height="72" rx="10" fill="#FFFFFF" stroke="#EDE7F8"/>
+  <rect x="416" y="352" width="70" height="8" rx="4" fill="#DCD0F2"/>
+  <rect x="416" y="368" width="96" height="6" rx="3" fill="#EBE5F7"/>
+  <rect x="416" y="380" width="60" height="6" rx="3" fill="#EBE5F7"/>
+  <circle cx="418" y="398" r="8" fill="#E6D9F8"/>
+  <rect x="404" y="422" width="122" height="62" rx="10" fill="#FFFFFF" stroke="#EDE7F8"/>
+  <rect x="416" y="436" width="80" height="8" rx="4" fill="#DCD0F2"/>
+  <rect x="416" y="452" width="90" height="6" rx="3" fill="#EBE5F7"/>
+  <rect x="416" y="464" width="50" height="6" rx="3" fill="#EBE5F7"/>
+  <!-- column 2 -->
+  <rect x="555" y="295" width="150" height="265" rx="14" fill="#F8F6FD"/>
+  <text x="575" y="322" font-family="Arial,sans-serif" font-size="12" fill="#8A7AAF" font-weight="700" letter-spacing="1">IN PROGRESS</text>
+  <circle cx="692" cy="318" r="11" fill="#F3EAFB"/>
+  <text x="692" y="322" font-family="Arial,sans-serif" font-size="10" fill="#C08DC8" text-anchor="middle">2</text>
+  <rect x="569" y="338" width="122" height="86" rx="10" fill="#FFFFFF" stroke="#F0E0F2"/>
+  <rect x="581" y="352" width="76" height="8" rx="4" fill="#EBCFDF"/>
+  <rect x="581" y="368" width="96" height="6" rx="3" fill="#F3E8EF"/>
+  <rect x="581" y="380" width="70" height="6" rx="3" fill="#F3E8EF"/>
+  <rect x="581" y="400" width="98" height="6" rx="3" fill="#F2E3EE"/>
+  <rect x="581" y="400" width="58" height="6" rx="3" fill="#D8A9CE"/>
+  <circle cx="583" cy="414" r="8" fill="#F2D9EA"/>
+  <circle cx="598" cy="414" r="8" fill="#E6D9F8"/>
+  <!-- column 3 -->
+  <rect x="720" y="295" width="150" height="265" rx="14" fill="#F8F6FD"/>
+  <text x="740" y="322" font-family="Arial,sans-serif" font-size="12" fill="#8A7AAF" font-weight="700" letter-spacing="1">DONE</text>
+  <circle cx="842" cy="318" r="11" fill="#EAF5EE"/>
+  <text x="842" y="322" font-family="Arial,sans-serif" font-size="10" fill="#7FB89A" text-anchor="middle">4</text>
+  <rect x="734" y="338" width="122" height="62" rx="10" fill="#FFFFFF" stroke="#E4EFE8"/>
+  <circle cx="748" cy="358" r="9" fill="#D7EDDF"/>
+  <path d="M744 358 L747 361 L753 354" fill="none" stroke="#7FB89A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="764" y="352" width="70" height="8" rx="4" fill="#D5E8DC"/>
+  <rect x="764" y="368" width="76" height="6" rx="3" fill="#EAF3EE"/>
+  <rect x="734" y="412" width="122" height="62" rx="10" fill="#FFFFFF" stroke="#E4EFE8"/>
+  <circle cx="748" cy="432" r="9" fill="#D7EDDF"/>
+  <path d="M744 432 L747 435 L753 428" fill="none" stroke="#7FB89A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="764" y="426" width="60" height="8" rx="4" fill="#D5E8DC"/>
+  <rect x="764" y="442" width="80" height="6" rx="3" fill="#EAF3EE"/>
+  <!-- floating collaborator card -->
+  <g filter="url(#sh)">
+    <rect x="760" y="520" width="240" height="130" rx="20" fill="#FFFFFF" stroke="#ECDFF5"/>
+  </g>
+  <text x="790" y="558" font-family="Arial,sans-serif" font-size="13" fill="#7A6A9A" font-weight="700">Team Collaboration</text>
+  <circle cx="800" cy="595" r="20" fill="#E8DDFB"/>
+  <text x="800" y="600" font-family="Georgia,serif" font-size="14" fill="#8A74C8" text-anchor="middle">A</text>
+  <circle cx="832" cy="595" r="20" fill="#F5DEEA"/>
+  <text x="832" y="600" font-family="Georgia,serif" font-size="14" fill="#C988A8" text-anchor="middle">B</text>
+  <circle cx="864" cy="595" r="20" fill="#DCECFB"/>
+  <text x="864" y="600" font-family="Georgia,serif" font-size="14" fill="#7AA8D0" text-anchor="middle">C</text>
+  <circle cx="896" cy="595" r="20" fill="#F3EEFF" stroke="#D9CEF2"/>
+  <text x="896" y="600" font-family="Arial,sans-serif" font-size="13" fill="#9A84D8" text-anchor="middle">+3</text>
+  <text x="935" y="628" font-family="Arial,sans-serif" font-size="11" fill="#A69BC0">6 members online</text>
+  <circle cx="848" cy="624" r="4" fill="#9FD3AE"/>
+  <!-- floating stat -->
+  <g filter="url(#sh)">
+    <rect x="90" y="440" width="170" height="90" rx="18" fill="#FFFFFF" stroke="#EDE6FA"/>
+  </g>
+  <text x="120" y="475" font-family="Arial,sans-serif" font-size="12" fill="#9A90B5">Progress</text>
+  <text x="120" y="505" font-family="Georgia,serif" font-size="28" fill="#7A5FC8" font-weight="700">78%</text>
+  <path d="M190 500 A28 28 0 1 1 218 478" fill="none" stroke="#EAE3F8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M190 500 A28 28 0 1 1 218 478" fill="none" stroke="#B9A5F5" stroke-width="7" stroke-linecap="round" stroke-dasharray="120 176"/>
+</svg>
