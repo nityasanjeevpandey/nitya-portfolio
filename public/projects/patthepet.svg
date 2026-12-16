@@ -20,7 +20,7 @@
   <text x="260" y="460" font-family="Arial,sans-serif" font-size="12" fill="#8AA7BF">Messages</text>
   <!-- main -->
   <text x="430" y="255" font-family="Georgia,serif" font-size="30" fill="#486F93">Pet Records</text>
-  <text x="430" y="282" font-family="Arial,sans-serif" font-size="13" fill="#95AEC4">Manage pets, appointments & care in one place</text>
+  <text x="430" y="282" font-family="Arial,sans-serif" font-size="13" fill="#95AEC4">Manage pets, appointments &amp; care in one place</text>
   <!-- pet cards -->
   <g filter="url(#sh)"><rect x="430" y="310" width="250" height="130" rx="18" fill="#FFFFFF" stroke="#E6EFF8"/></g>
   <circle cx="480" cy="365" r="34" fill="#FBEFDB"/><path d="M468 360 C468 352 476 348 480 354 C484 348 492 352 492 360 C492 372 480 382 480 382 C480 382 468 372 468 360 Z" fill="#F2C9A8"/>

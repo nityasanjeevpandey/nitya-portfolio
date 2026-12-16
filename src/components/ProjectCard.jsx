@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
+import ProjectPreview from "./ProjectPreview";
 
 export default function ProjectCard({ project, index }) {
   const ref = useRef(null);
@@ -36,7 +37,7 @@ export default function ProjectCard({ project, index }) {
       ref={ref}
       onMouseMove={handleMove}
       onMouseLeave={handleLeave}
-      className="tilt-card group relative rounded-[28px] overflow-hidden bg-white/60 backdrop-blur-xl border border-white/80 shadow-[0_10px_40px_rgba(120,100,170,0.08)]"
+      className="tilt-card group relative flex h-full flex-col rounded-[28px] overflow-hidden bg-white/60 backdrop-blur-xl border border-white/80 shadow-[0_10px_40px_rgba(120,100,170,0.08)]"
       style={{ transform, transition: "transform 180ms ease-out" }}
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -53,15 +54,16 @@ export default function ProjectCard({ project, index }) {
         }}
       />
 
-      {/* Image */}
-      <div className="relative overflow-hidden" style={{ background: project.accentSoft }}>
+      {/* Project preview — custom in-app mockup, no external image needed */}
+      <div className="relative shrink-0 overflow-hidden" style={{ background: project.accentSoft }}>
         <div className="aspect-[4/3] overflow-hidden">
-          <img
-            src={project.image}
-            alt={`${project.name} project preview`}
-            className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-            loading="lazy"
-          />
+          <div
+            role="img"
+            aria-label={`${project.name} interface preview`}
+            className="h-full w-full px-3 pb-3 pt-11 transition-transform duration-700 ease-out group-hover:scale-[1.04] sm:px-4 sm:pb-4"
+          >
+            <ProjectPreview project={project} />
+          </div>
         </div>
         <div className="absolute top-4 left-4 flex flex-wrap gap-2 pr-4">
           {project.tags.slice(0, 2).map((tag) => (
@@ -76,7 +78,7 @@ export default function ProjectCard({ project, index }) {
       </div>
 
       {/* Content */}
-      <div className="p-6 md:p-7">
+      <div className="flex flex-1 flex-col p-6 md:p-7">
         <p className="text-[11px] font-semibold tracking-[0.18em] uppercase mb-2" style={{ color: project.accent }}>
           {project.tagline}
         </p>
@@ -87,7 +89,7 @@ export default function ProjectCard({ project, index }) {
           {project.description}
         </p>
 
-        <div className="flex flex-wrap gap-2 mb-6">
+        <div className="flex flex-wrap gap-2 mb-5">
           {project.tags.map((tag) => (
             <span key={tag} className="tag-pill">
               {tag}
@@ -95,7 +97,7 @@ export default function ProjectCard({ project, index }) {
           ))}
         </div>
 
-        <div className="flex items-center gap-3 pt-2">
+        <div className="mt-auto flex flex-wrap items-center gap-3 pt-2">
           {project.github ? (
             <a
               href={project.github}

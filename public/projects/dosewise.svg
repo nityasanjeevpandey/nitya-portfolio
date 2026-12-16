@@ -18,7 +18,7 @@
     <rect x="420" y="180" rx="36" width="360" height="440" fill="#FFFFFF" stroke="#DCEEE4" stroke-width="2"/>
   </g>
   <rect x="440" y="210" width="320" height="220" rx="22" fill="#F4FAF7" stroke="#E4F0E8"/>
-  <!-- screen content: time & reminder -->
+  <!-- screen content: time &amp; reminder -->
   <text x="600" y="265" font-family="Georgia,serif" font-size="46" fill="#4E7F67" text-anchor="middle" font-weight="700">09:00</text>
   <text x="600" y="292" font-family="Arial,sans-serif" font-size="13" fill="#8AAE9A" text-anchor="middle" letter-spacing="2">MORNING REMINDER</text>
   <!-- pill icon -->
