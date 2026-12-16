@@ -95,7 +95,7 @@
     <path d="M25 0 Q40 -10 50 5" fill="none" stroke="#DCCBE8" stroke-width="1.5"/>
   </g>
   <text x="500" y="548" font-family="Georgia,serif" font-size="16" fill="#6E5565">Soy Candle</text>
-  <text x="500" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Glow & Co.</text>
+  <text x="500" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Glow &amp; Co.</text>
   <rect x="500" y="582" width="64" height="22" rx="11" fill="#FBEEF4"/>
   <text x="532" y="597" font-family="Arial,sans-serif" font-size="10" fill="#C07A9E" text-anchor="middle">₹ 450</text>
   <circle cx="650" cy="592" r="14" fill="#FBEEF5" stroke="#F0D8E6"/>
@@ -123,7 +123,7 @@
     </g>
   </g>
   <text x="740" y="548" font-family="Georgia,serif" font-size="16" fill="#6E5565">Handmade Tote</text>
-  <text x="740" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Thread & Tales</text>
+  <text x="740" y="570" font-family="Arial,sans-serif" font-size="12" fill="#B8A5B0">by Thread &amp; Tales</text>
   <rect x="740" y="582" width="64" height="22" rx="11" fill="#FBEEF4"/>
   <text x="772" y="597" font-family="Arial,sans-serif" font-size="10" fill="#C07A9E" text-anchor="middle">₹ 650</text>
   <circle cx="890" cy="592" r="14" fill="#FBEEF5" stroke="#F0D8E6"/>
